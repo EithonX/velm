@@ -269,7 +269,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Download native preview binary (linux-amd64)
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: velm-preview-linux-amd64
           path: dist-preview
@@ -311,7 +311,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Download native preview binary (windows-amd64)
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: velm-preview-windows-amd64
           path: dist-preview
